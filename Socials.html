@@ -1,0 +1,184 @@
+<!doctype html>
+<html>
+<head>
+	
+<meta charset="utf-8">
+	
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+	
+	<style>
+	body {
+		background: #412628;
+	} #page {
+		width: 928px;
+		height: 1228px;
+		background: #efe8e1;
+		margin: 0 auto;
+		border: 2px solid black;
+		box-shadow: 7px 7px 7px black;
+	} h1 {
+		text-align: center;
+		font: 48pt/1.4em 'Cinzel';
+	} #textbox {
+    width: 100%;
+    max-width: 1020px;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    margin: 0 auto;
+    gap: 30px;
+}
+
+figure {
+    text-align: center;
+    margin: 0;
+    width: 200px;
+    flex-shrink: 0;
+}
+
+figure img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+figcaption {
+    text-align: center;
+    margin-top: 10px;
+} #enlargedImage {
+    display: none;
+    position: fixed;
+    z-index: 9999;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(0, 0, 0, 0.9);
+    justify-content: center;
+    align-items: center;
+}
+
+#enlargedImage img {
+    width: auto;
+    height: auto;
+    max-width: 85vw;
+    max-height: 85vh;
+    object-fit: contain;
+    cursor: pointer;
+} p {
+		font: 14pt/1.4em 'Cinzel';
+		width: 728px;
+		margin: 0 auto;
+	align-content: center;
+	} 
+.cinzel-<uniquifier> {
+  font-family: "Cinzel", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} nav {
+    text-align: center;
+    margin-top: 30px;
+} nav a {
+    display: inline-block;
+    padding: 12px 40px;
+    background-color: #412628;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px;
+} nav a:hover {
+    background-color: #888;
+} .info-table {
+    width: 400px;
+    border-collapse: collapse;
+    margin: 30px auto;
+}
+
+.info-table th {
+    border: 1px solid black;
+    padding: 12px;
+    background-color: #dddddd;
+    text-align: center;
+}
+
+.info-table td {
+    border: 1px solid black;
+    padding: 15px;
+    height: 1px;
+    vertical-align: top;
+	text-align: center;
+} .form {
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #efe8e1;
+    border: 1px solid dimgray;
+    border-radius: 6px;
+    box-shadow: 2px 3px 6px darkgray;
+}
+	
+<title>Socials</title>
+	</style>
+</head>
+
+<body>
+	
+	<div id="page">
+			<h1>Robyn Mavrose Portfolio</h1>
+	<nav>
+	<a href="index.html">Home</a>
+	<a href="RMportfolio.html">Portfolio</a>
+	</nav>
+		
+		<table class="info-table">
+    <tr>
+        <th>Instagram: robyn.mavrose</th>
+    </tr>
+
+    <tr>
+        <td>
+           The place to contact me regarding commission works or any questions you may have!
+    </tr>
+	<tr>
+		 <th>Youtube: robyn.mavrose</th>
+	</tr>
+	<tr>
+	 <td>If you wish to see me draw in real time, and work on pieces this, is the platform to go to! Where I will share information on art tips, history, and hopefully more! </td>
+	</tr>
+</table>
+		
+	<form class="form">
+		<p>Comment/Commission reachout:</p>
+	<label for="fname">First Name:</label><br>
+	<input type="text" id="fname" name="fname"><br>
+	<label for="lname">Last Name:</label><br>
+	<input type="text" id="lname" name="lname"><br>
+		
+	<label for="rout">Contact 1:</label><br>
+	<input type="text" id="rout" name="Contact 1:"><br>
+	<label for="rrout">Contact 2:</label><br>
+	<input type="text" id="rrout" name="Contact 2:"><br>
+		
+	<label for="comment">Comment:</label><br>
+	<input type="text" id="comment" name="Comments:"><br>
+</form>
+
+	<form class="form">
+		<input type="radio" id="html" name="fav_language" value="HTML">
+		<label for="html">Would like to commision</label><br>
+		<input type="radio" id="css" name="fav_language" value="CSS">
+		<label for="css">Might like to commision</label><br>
+		<input type="radio" id="java" name="fav_language" value="JAVA">
+		<label for="java">Would not like to commision</label><br>
+		<input type="submit" value="submit">
+	</form>
+	</div>
+		
+</body>
+</html>
